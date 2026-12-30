@@ -32,8 +32,6 @@ services:
       - prometheus_sd:/prometheus_sd
   nginx:
     image: nginx:stable
-    ports:
-      - "443:443"
     depends_on:
       - promsrv
       - web
